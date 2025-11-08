@@ -1,0 +1,48 @@
+# --- Entornos virtuales ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Configuración local y variables de entorno ---
+.env
+.env.*
+
+# --- Archivos de caché de Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Archivos de notebooks ---
+.ipynb_checkpoints/
+
+# --- Archivos de logs y temporales ---
+*.log
+*.tmp
+*.bak
+*.swp
+*.DS_Store
+Thumbs.db
+
+# --- Archivos de compilación / distribución ---
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Configuración de IDEs ---
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --- Carpetas de datos temporales o salidas ---
+data/tmp/
+output/
+temp/
+logs/
+
+# --- Archivos específicos del sistema operativo ---
+.DS_Store
+ehthumbs.db
+Icon?
